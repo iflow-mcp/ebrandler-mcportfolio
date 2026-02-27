@@ -1,10 +1,10 @@
 [project]
-name = "mcportfolio"
+name = "iflow_mcp_ebrandler_mcportfolio"
 version = "0.1.0"
 description = "LLM-driven portfolio optimization with Model-Constraint-Problem (MCP) interface"
 author = "Edward Brandler"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 license = {text = "Apache-2.0"}
 dependencies = [
     "pydantic>=2.7.2",
@@ -48,7 +48,7 @@ omit = ["tests/*", "**/__init__.py"]
 [tool.ruff]
 line-length = 120
 indent-width = 4
-target-version = "py312"
+target-version = "py311"
 
 [tool.ruff.lint]
 select = ["E", "F", "B", "N", "UP", "ANN", "RUF"]
@@ -59,4 +59,3 @@ packages = ["mcportfolio"]
 
 [project.scripts]
 mcportfolio = "mcportfolio.server.main:main"
-
